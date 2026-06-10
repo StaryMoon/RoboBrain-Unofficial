@@ -1,0 +1,50 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the original paper."
+title: "RoboBrain: A Unified Brain Model for Robotic Manipulation from Abstract to Concrete"
+type: software
+authors:
+  - family-names: Liu
+    given-names: Minghao
+repository-code: "https://github.com/StaryMoon/RoboBrain-Unofficial"
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "RoboBrain: A Unified Brain Model for Robotic Manipulation from Abstract to Concrete"
+  authors:
+  - family-names: Ji
+    given-names: Yuheng
+  - family-names: Tan
+    given-names: Huajie
+  - family-names: Shi
+    given-names: Jiayu
+  - family-names: Hao
+    given-names: Xiaoshuai
+  - family-names: Zhang
+    given-names: Yuan
+  - family-names: Zhang
+    given-names: Hengyuan
+  - family-names: Wang
+    given-names: Pengwei
+  - family-names: Zhao
+    given-names: Mengdi
+  - family-names: Mu
+    given-names: Yao
+  - family-names: An
+    given-names: Pengju
+  - family-names: Xue
+    given-names: Xinda
+  - family-names: Su
+    given-names: Qinghang
+  - family-names: Lyu
+    given-names: Huaihai
+  - family-names: Zheng
+    given-names: Xiaolong
+  - family-names: Liu
+    given-names: Jiaming
+  - family-names: Wang
+    given-names: Zhongyuan
+  - family-names: Zhang
+    given-names: Shanghang
+  conference: "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)"
+  year: 2025
+  url: "https://openaccess.thecvf.com/content/CVPR2025/html/Ji_RoboBrain_A_Unified_Brain_Model_for_Robotic_Manipulation_from_Abstract_CVPR_2025_paper.html"
